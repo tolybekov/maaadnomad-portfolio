@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maaadnomad Admin</title>
+    <meta name="robots" content="noindex" />
+    <link rel="stylesheet" href="./admin.css?v=20260502-3" />
+  </head>
+  <body>
+    <main class="admin-shell">
+      <header class="admin-header">
+        <div>
+          <p class="eyebrow">Maaadnomad</p>
+          <h1>Portfolio Admin</h1>
+        </div>
+        <a href="./index.html">View Site</a>
+      </header>
+
+      <section class="auth-panel" data-auth-panel>
+        <h2>Sign In</h2>
+        <p>Use the Supabase Auth admin account you created for this site.</p>
+        <form class="auth-form" data-auth-form>
+          <label>
+            Email
+            <input name="email" type="email" autocomplete="email" required />
+          </label>
+          <label>
+            Password
+            <input
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              required
+            />
+          </label>
+          <button type="submit">Sign In</button>
+        </form>
+      </section>
+
+      <section class="admin-app" data-admin-app hidden>
+        <div class="admin-bar">
+          <p data-user-email></p>
+          <button type="button" data-sign-out>Sign Out</button>
+        </div>
+
+        <section class="admin-grid">
+          <form class="item-form" data-item-form>
+            <div class="section-heading">
+              <p class="eyebrow">Item</p>
+              <h2>Create or Update</h2>
+            </div>
+
+            <label>
+              Existing Item
+              <select name="existingItem" data-existing-item>
+                <option value="">New item</option>
+              </select>
+            </label>
+
+            <div class="field-row">
+              <label>
+                Label
+                <input name="label" type="text" placeholder="TH-01" required />
+              </label>
+              <label>
+                Kind
+                <select name="kind" required>
+                  <option value="designs">Design</option>
+                  <option value="videos">Video</option>
+                </select>
+              </label>
+            </div>
+
+            <label>
+              Title
+              <input name="title" type="text" placeholder="TH-01" />
+            </label>
+
+            <div class="field-row">
+              <label>
+                Item Order
+                <input name="sortOrder" type="number" min="0" step="1" value="1" />
+              </label>
+              <label class="check-field">
+                <input name="isActive" type="checkbox" checked />
+                Visible
+              </label>
+            </div>
+
+            <label>
+              Upload Photos or Videos
+              <input
+                name="mediaFiles"
+                type="file"
+                accept="image/png,image/jpeg,image/webp,image/gif,video/mp4,video/webm,video/quicktime"
+                multiple
+              />
+            </label>
+
+            <label>
+              Video Poster Image
+              <input
+                name="posterFile"
+                type="file"
+                accept="image/png,image/jpeg,image/webp"
+              />
+            </label>
+
+            <label>
+              Alt Text
+              <input name="altText" type="text" placeholder="Black hoodie front view" />
+            </label>
+
+            <button type="submit">Save Item and Upload</button>
+          </form>
+
+          <section class="library-panel">
+            <div class="section-heading">
+              <p class="eyebrow">Library</p>
+              <h2>Items and Media</h2>
+            </div>
+            <div class="library-list" data-library-list></div>
+          </section>
+        </section>
+      </section>
+
+      <p class="status-line" data-status></p>
+    </main>
+
+    <script src="./supabase-config.js?v=20260502-6"></script>
+    <script type="module" src="./admin.js?v=20260502-6"></script>
+  </body>
+</html>

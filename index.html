@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maaadnomad Design</title>
+    <meta
+      name="description"
+      content="Maaadnomad is a minimal creative portfolio for digital designs, apparel concepts, videos, vlogs, and promos."
+    />
+    <link rel="stylesheet" href="./styles.css?v=20260502-5" />
+  </head>
+  <body>
+    <main class="portfolio-page" id="top">
+      <section class="grid-view" data-grid-view>
+        <button
+          class="zoom-toggle"
+          type="button"
+          aria-label="Zoom in"
+          aria-pressed="false"
+          data-zoom-toggle
+        >
+          +
+        </button>
+
+        <header class="portfolio-header" aria-label="Portfolio filters">
+          <nav class="portfolio-tabs" aria-label="Portfolio categories">
+            <button class="tab-button is-active" type="button" data-filter="designs">
+              Designs
+            </button>
+            <button class="tab-button" type="button" data-filter="videos">
+              Videos
+            </button>
+          </nav>
+        </header>
+
+        <section class="portfolio-grid" aria-live="polite" data-portfolio-grid></section>
+      </section>
+
+      <section class="item-view" aria-live="polite" data-item-view hidden>
+        <button class="item-back" type="button" aria-label="Back to main view" data-back>
+          &lt;
+        </button>
+
+        <button
+          class="item-arrow item-arrow-prev"
+          type="button"
+          aria-label="Previous media"
+          data-prev-media
+        >
+          &lt;
+        </button>
+
+        <div class="item-stage" data-item-stage>
+          <div class="design-carousel" aria-label="Design photos" data-design-carousel></div>
+          <div class="video-stage" data-video-stage></div>
+          <p class="media-counter" data-media-counter></p>
+          <p class="item-label" data-item-label></p>
+        </div>
+
+        <button
+          class="item-arrow item-arrow-next"
+          type="button"
+          aria-label="Next media"
+          data-next-media
+        >
+          &gt;
+        </button>
+      </section>
+    </main>
+
+    <script src="./supabase-config.js?v=20260502-3"></script>
+    <script type="module" src="./script.js?v=20260502-3"></script>
+  </body>
+</html>
