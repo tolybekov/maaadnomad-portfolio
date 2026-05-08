@@ -18,11 +18,13 @@ body {
   color: var(--ink);
   background: var(--bg);
   font-family:
+    "Helvetica Neue LT Pro",
     "SF Pro Text",
     "SF Pro Display",
+    "Helvetica Neue",
+    Helvetica,
     -apple-system,
     BlinkMacSystemFont,
-    "Helvetica Neue",
     Arial,
     sans-serif;
   text-transform: uppercase;
